@@ -4,341 +4,451 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hydro Pilarmas</title>
-<meta name="claude:search" content="Website Hydro Pilarmas, air minum isi ulang galon 19 liter dari Baros, Kota Sukabumi. Pengunjung membaca kualitas air, proses pengolahan, layanan untuk rumah, kantor dan usaha, cara pesan, lalu memesan lewat WhatsApp atau mengajukan uji coba. Tampilan terang dan lapang dengan foto galon biru, teks navy dan aksen emas tipis, seperti website brand air minum lokal.">
+<meta name="claude:search" content="Landing page Hydro Pilarmas, air minum isi ulang galon 19 liter dari Baros, Kota Sukabumi. Pengunjung melihat angka kualitas, proses 6 tahap, layanan per segmen, cara pesan, lalu memesan lewat WhatsApp atau mengisi form uji coba untuk hotel, restoran dan kafe. Tampilan gelap navy dengan aksen emas, kartu bergaris tipis dan galon biru bercahaya, seperti website brand air minum premium.">
 <meta name="description" content="Hydro Pilarmas: air minum isi ulang galon 19 L, TDS 3 ppm, pH 7,5, bersertifikat Halal Indonesia. Antar Sabtu–Kamis di wilayah Kota & Kabupaten Sukabumi.">
-<meta name="theme-color" content="#0A1F3D">
+<meta name="theme-color" content="#061428">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#ffffff;--soft:#EEF4FB;--ink:#0B2545;--mute:#4A5E78;--line:#DCE6F2;--navy:#0A1F3D;--blue:#1E5FC8;--gold:#C9A44C;--wa:#1E8E4E;--wa2:#18763F}
+/* VOICE premium brand site, calm and precise
+   IDEA the Hydro Pilarmas IG set as a website: night-navy stage, gold labels, the galon lit from within
+   PICTURE the real galon on a thin gold-rimmed pedestal with a blue glow behind it
+   COLOUR surface #061428, panels #0B1F3A/#0F294A, ink #F4F8FC, gold #E5B94C, WhatsApp green #15803D
+   TYPE Plus Jakarta Sans 700-800 headings, Inter body, JetBrains Mono for figures
+   LAYOUT laptop: text left, galon right, then banded sections; phone: title, galon, buttons stacked */
+:root{color-scheme:dark;--s0:#061428;--s1:#0B1F3A;--s2:#0F294A;--s3:#16355C;--ink:#F4F8FC;--mute:#B8D0E8;--dim:#8FA9C8;--line:#21426B;--line2:#2D5585;--gold:#E5B94C;--gold-ink:#1A1200;--gold-soft:rgba(229,185,76,.14);--wa:#15803D;--wa2:#16A34A;--royal:#1E73E8;--r:12px;--r2:16px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--s0)}
+body{margin:0;background:var(--s0);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
-a{color:var(--blue)}
-h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em;text-wrap:balance;color:var(--navy)}
-h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
-h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+h3{font-size:17px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
 p{margin:0}
-.sec{padding:clamp(64px,8vw,112px) max(5vw,20px)}
-.wrap{max-width:1120px;margin:0 auto}
-.kicker{display:block;color:var(--gold);font-weight:700;font-size:15px;margin-bottom:10px}
-.lead{color:var(--mute);font-size:18px;max-width:60ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;font:700 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(56px,7vw,96px) max(5vw,20px)}
+.alt{background:var(--s1);border-block:1px solid var(--line)}
+.wrap{max-width:1160px;margin:0 auto}
+.label{display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:var(--gold-ink);font:600 12px/1 Inter,sans-serif;letter-spacing:.01em;padding:7px 12px;border-radius:6px}
+.head{display:grid;gap:12px;margin-bottom:clamp(28px,3.5vw,44px);max-width:640px}
+.head p{color:var(--mute)}
+.head .label{justify-self:start}
+.gold{color:var(--gold)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 22px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s ease-out,border-color .15s ease-out,transform .15s ease-out}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .btn-wa{background:var(--wa);color:#fff}
 .btn-wa:hover{background:var(--wa2)}
-.btn-ghost{color:var(--navy);border-color:var(--line);background:#fff}
-.btn-ghost:hover{border-color:var(--navy)}
-.wa-i{width:20px;height:20px;flex:none;fill:currentColor}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.btn-line{background:transparent;color:var(--gold);border-color:var(--gold)}
+.btn-line:hover{background:var(--gold-soft)}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dot{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--gold);background:var(--s2);color:var(--gold);display:grid;place-items:center}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r2);padding:22px;transition:border-color .15s ease-out}
+.card:hover{border-color:var(--line2)}
+.card p{color:var(--mute);font-size:14.5px;line-height:1.6}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
- <symbol id="drops" viewBox="0 0 30 22"><path d="M6 6s-4.5 5-4.5 8.3a4.5 4.5 0 0 0 9 0C10.5 11 6 6 6 6Zm9-6s-5.5 6.2-5.5 10.3a5.5 5.5 0 0 0 11 0C20.5 6.2 15 0 15 0Zm9 6s-4.5 5-4.5 8.3a4.5 4.5 0 0 0 9 0C28.5 11 24 6 24 6Z"/></symbol>
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+ <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11Z"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></symbol>
+ <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/></symbol>
+ <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5Z"/><path d="M3 13l9 5 9-5"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-logo" viewBox="0 0 30 22"><path fill="currentColor" stroke="none" d="M6 6s-4.5 5-4.5 8.3a4.5 4.5 0 0 0 9 0C10.5 11 6 6 6 6Zm9-6s-5.5 6.2-5.5 10.3a5.5 5.5 0 0 0 11 0C20.5 6.2 15 0 15 0Zm9 6s-4.5 5-4.5 8.3a4.5 4.5 0 0 0 9 0C28.5 11 24 6 24 6Z"/></symbol>
 </svg>
 
 <style>
-.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:28px;height:68px;max-width:1120px;padding-inline:max(0px,0px)}
-.top{padding-inline:max(5vw,20px)}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;color:var(--navy)}
-.logo svg{width:30px;height:22px;fill:var(--blue)}
-.logo b{font-weight:800;font-size:18px;letter-spacing:.02em}
-.logo span{color:var(--gold);font-weight:700;font-size:18px;letter-spacing:.02em}
-.nav{display:flex;gap:26px;font-size:15px;font-weight:600}
-.nav a{color:var(--mute);text-decoration:none}
-.nav a:hover{color:var(--navy)}
-.top .btn{min-height:42px;padding:8px 18px;font-size:15px}
-@media(max-width:860px){.nav{display:none}}
+.top{position:sticky;top:0;z-index:40;background:rgba(6,20,40,.86);backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:66px;padding-inline:max(5vw,20px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.mark{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);background:var(--s2);display:grid;place-items:center;color:#6FB6FF}
+.mark svg{width:22px;height:16px}
+.brand b{display:block;font:800 16px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.04em}
+.brand small{display:block;font:600 11px/1.4 Inter,sans-serif;color:var(--gold);letter-spacing:.22em}
+.nav{display:flex;gap:26px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;color:var(--mute);transition:color .15s}
+.nav a:hover{color:var(--ink)}
+.top .btn{min-height:40px;padding:9px 16px;font-size:14px;border-radius:8px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--s2);color:var(--ink);place-items:center;cursor:pointer}
+.drawer{display:none;border-top:1px solid var(--line);padding:8px max(5vw,20px) 16px;background:var(--s0)}
+.drawer a{display:block;padding:12px 0;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+.drawer a:last-child{border-bottom:0}
+.drawer.on{display:block}
+@media(max-width:900px){.nav{display:none}.menu-btn{display:grid}}
 </style>
 <header class="top">
  <div class="wrap">
-  <a class="logo" href="#top" aria-label="Hydro Pilarmas, ke atas"><svg><use href="#drops"/></svg><b>HYDRO</b><span>PILARMAS</span></a>
-  <nav class="nav" aria-label="Menu utama"><a href="#kualitas">Kualitas</a><a href="#proses">Proses</a><a href="#layanan">Layanan</a><a href="#pesan">Cara pesan</a><a href="#faq">FAQ</a></nav>
-  <a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="wa-i"><use href="#wa"/></svg>Pesan</a>
+  <a class="brand" href="#top" aria-label="Hydro Pilarmas, ke atas">
+   <span class="mark"><svg><use href="#i-logo"/></svg></span>
+   <span><b>HYDRO</b><small>PILARMAS</small></span>
+  </a>
+  <nav class="nav" aria-label="Menu utama"><a href="#kualitas">Kualitas</a><a href="#proses">Proses</a><a href="#layanan">Layanan</a><a href="#cara-pesan">Cara pesan</a><a href="#uji-coba">Uji coba Horeca</a><a href="#faq">FAQ</a></nav>
+  <a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="ico"><use href="#i-wa"/></svg>Pesan</a>
+  <button class="menu-btn" id="mb" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="dr"><svg class="ico"><use href="#i-menu"/></svg></button>
  </div>
+ <div class="drawer" id="dr"><a href="#kualitas">Kualitas</a><a href="#proses">Proses</a><a href="#layanan">Layanan</a><a href="#cara-pesan">Cara pesan</a><a href="#uji-coba">Uji coba Horeca</a><a href="#faq">FAQ</a></div>
 </header>
 
 <style>
-.hero{padding:clamp(40px,6vw,80px) max(5vw,20px) 0;background:linear-gradient(180deg,#fff 0%,var(--soft) 100%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:end}
-.hero .txt{padding-bottom:clamp(40px,6vw,88px)}
-.hero h1{font-size:clamp(38px,5.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1.05}
-.hero h1 em{font-style:normal;color:var(--blue)}
-.hero .lead{margin-top:20px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 80% 30%,rgba(30,115,232,.22),transparent 60%),radial-gradient(60% 70% at 0% 0%,rgba(229,185,76,.07),transparent 60%),var(--s0);border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;left:-15%;top:-60%;width:60%;height:220%;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.045) 50%,transparent 65%);transform:rotate(12deg);pointer-events:none}
+.hero .wrap{position:relative;padding-inline:max(5vw,20px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:18px 0 18px}
+.hero .lead{color:var(--mute);font-size:17px;max-width:54ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.facts{margin-top:28px;color:var(--mute);font-size:15px}
-.facts b{color:var(--navy)}
-.photo{position:relative;display:flex;justify-content:center}
-.photo::before{content:"";position:absolute;bottom:0;left:6%;right:6%;height:72%;background:#fff;border-radius:999px 999px 0 0;box-shadow:0 -1px 0 var(--line)}
-.photo img{position:relative;width:min(330px,74%);filter:drop-shadow(0 24px 30px rgba(10,31,61,.22))}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.photo img{width:min(250px,62%)}.cta .btn{flex:1 1 200px}}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--mute);font-size:14px}
+.ticks span{display:inline-flex;align-items:center;gap:8px}
+.ticks svg{width:16px;height:16px;color:var(--gold)}
+.stage{position:relative;display:grid;place-items:center;padding:10px 0 0}
+.glow{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(64,150,255,.42),rgba(30,115,232,.12) 60%,transparent);top:6%}
+.ring{position:absolute;width:86%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(229,185,76,.35);top:2%}
+.ring::after{content:"";position:absolute;inset:7%;border-radius:50%;border:1px dashed rgba(229,185,76,.18)}
+.gal{position:relative;z-index:2;width:min(290px,60%);filter:drop-shadow(0 30px 26px rgba(0,0,0,.5))}
+.plinth{position:relative;z-index:1;width:min(360px,80%);height:46px;margin-top:-24px;border-radius:50%;background:radial-gradient(60% 100% at 50% 30%,#1C2E4A,#0A1426);box-shadow:inset 0 2px 0 rgba(229,185,76,.85),0 18px 30px rgba(0,0,0,.45)}
+.spec{position:relative;z-index:3;margin-top:22px;display:inline-flex;gap:14px;align-items:center;padding:10px 16px;border:1px solid var(--line2);border-radius:999px;background:rgba(11,31,58,.8);font-size:13px;color:var(--gold);white-space:nowrap}
+.spec i{width:4px;height:4px;border-radius:50%;background:var(--line2)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{order:2}.gal{width:min(220px,56%)}.cta .btn{flex:1 1 220px}}
 </style>
 <section class="hero" id="top">
  <div class="wrap">
-  <div class="txt">
-   <span class="kicker">Air minum galon 19 liter dari Baros, Sukabumi</span>
-   <h1>Air murni untuk rumah, kantor, dan <em>dapur usaha Anda</em></h1>
-   <p class="lead">Kami mengolah setiap galon lewat enam tahap pemurnian, mengecek TDS dan pH-nya secara berkala, lalu mengantarnya dalam keadaan tersegel.</p>
+  <div>
+   <span class="label">Air minum galon 19 L · Kota Sukabumi</span>
+   <h1>Murni, halal, <span class="gold">diantar tepat waktu</span></h1>
+   <p class="lead">Hydro Pilarmas mengolah air lewat Hydro Purification System 6 tahap dan mengeceknya berkala sebelum dikirim. Untuk rumah, kantor, sekolah, warung, hingga hotel, restoran dan kafe.</p>
    <div class="cta">
-    <a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="wa-i"><use href="#wa"/></svg>Pesan lewat WhatsApp</a>
-    <a class="btn btn-ghost" href="#uji-coba">Uji coba untuk usaha</a>
+    <a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="ico"><use href="#i-wa"/></svg>Pesan via WhatsApp</a>
+    <a class="btn btn-line" href="#uji-coba">Uji coba untuk usaha<svg class="ico"><use href="#i-arrow"/></svg></a>
    </div>
-   <p class="facts"><b>TDS 3 ppm</b> · <b>pH 7,5</b> · Bersertifikat Halal Indonesia · Antar Sabtu–Kamis</p>
+   <div class="ticks"><span><svg class="ico"><use href="#i-check"/></svg>Halal Indonesia</span><span><svg class="ico"><use href="#i-check"/></svg>Antar Sabtu–Kamis</span><span><svg class="ico"><use href="#i-check"/></svg>Tutup bersegel</span></div>
   </div>
-  <div class="photo"><img src="galon.webp" alt="Galon Hydro Pilarmas 19 liter dengan label TDS 3 dan pH 7,5" width="600" height="1163"></div>
- </div>
-</section>
-
-<style>
-.nums{border-block:1px solid var(--line);padding:36px max(5vw,20px)}
-.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.n b{display:block;font-size:clamp(28px,3vw,36px);font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
-.n span{color:var(--mute);font-size:15px;overflow-wrap:anywhere}
-.n+.n{border-left:1px solid var(--line);padding-left:24px}
-@media(max-width:820px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.n:nth-child(3){border-left:0;padding-left:0}}
-</style>
-<section class="nums" id="kualitas" aria-label="Angka kualitas">
- <div class="wrap">
-  <div class="n"><b>3 ppm</b><span>TDS, zat terlarut sangat rendah</span></div>
-  <div class="n"><b>7,5</b><span>pH seimbang, pas untuk seduhan</span></div>
-  <div class="n"><b>6 tahap</b><span>pemurnian sampai membran RO</span></div>
-  <div class="n"><b>Halal</b><span>Tersertifikasi Halal Indonesia</span></div>
- </div>
-</section>
-
-<style>
-.proc .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
-.proc figure{margin:0;position:sticky;top:96px}
-.proc figure img{border-radius:24px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%}
-.proc figcaption{margin-top:12px;color:var(--mute);font-size:15px}
-.proc h2{margin-bottom:16px}
-.steps{list-style:none;margin:32px 0 0;padding:0;counter-reset:st}
-.steps li{counter-increment:st;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
-.steps li:last-child{border-bottom:1px solid var(--line)}
-.steps li::before{content:counter(st);width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--blue);font-weight:800;display:grid;place-items:center;font-size:16px}
-.steps p{color:var(--mute);font-size:16px;margin-top:2px}
-.zones{margin-top:40px;padding:24px 26px;background:var(--soft);border-radius:20px}
-.zones h3{margin-bottom:8px}
-.zones p{color:var(--mute);font-size:16px}
-@media(max-width:820px){.proc .wrap{grid-template-columns:minmax(0,1fr)}.proc figure{position:static;max-width:440px}}
-</style>
-<section class="sec proc" id="proses">
- <div class="wrap">
-  <figure>
-   <img src="tutup.webp" alt="Tutup galon Hydro Pilarmas bersegel dengan stiker TDS 3 dan pH 7,5" width="800" height="752" loading="lazy">
-   <figcaption>Setiap galon dikirim dengan tutup bersegel dan stiker Hydro Pilarmas.</figcaption>
-  </figure>
-  <div>
-   <span class="kicker">Hydro Purification System</span>
-   <h2>Dari air baku sampai segel, prosesnya tertutup</h2>
-   <p class="lead">Air tidak bersentuhan dengan udara terbuka dari tahap pertama sampai galon disegel. Hasil akhirnya kami ukur berkala sebelum dikirim.</p>
-   <ol class="steps">
-    <li><div><h3>Air baku tertutup</h3><p>Air ditampung dan dialirkan dalam sistem tertutup.</p></div></li>
-    <li><div><h3>Penyaringan awal</h3><p>Menahan partikel kasar dan endapan.</p></div></li>
-    <li><div><h3>Filtrasi media</h3><p>Menjernihkan serta menetralkan bau dan rasa.</p></div></li>
-    <li><div><h3>Filtrasi halus</h3><p>Menyaring partikel mikro sebelum masuk RO.</p></div></li>
-    <li><div><h3>Membran RO</h3><p>Menurunkan TDS sampai sekitar 3 ppm.</p></div></li>
-    <li><div><h3>Pengisian dan segel</h3><p>Galon diisi di ruang tertutup, lalu disegel.</p></div></li>
-   </ol>
-   <div class="zones">
-    <h3>Empat area kerja yang terpisah</h3>
-    <p>Pengolahan, pencucian galon, pengisian dan segel, serta penyimpanan dan muat pagi punya ruangnya masing-masing. Galon bersih tidak pernah bercampur dengan galon kosong.</p>
-   </div>
+  <div class="stage">
+   <div class="glow"></div><div class="ring"></div>
+   <img class="gal" src="galon.webp" alt="Galon Hydro Pilarmas 19 liter dengan label TDS 3, pH 7,5" width="600" height="1163">
+   <div class="plinth"></div>
+   <div class="spec mono">TDS 3 ppm <i></i> pH 7,5 <i></i> 19 Liter</div>
   </div>
  </div>
 </section>
 
 <style>
-.svc{background:var(--soft)}
-.svc .head{max-width:680px;margin-bottom:40px}
-.svc .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px}
-.big{background:var(--navy);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:16px}
-.big h3{color:#fff;font-size:clamp(24px,2.6vw,30px);line-height:1.2}
-.big p{color:#C9D6EA}
-.big ul{margin:0;padding-left:20px;color:#E4ECF7;display:grid;gap:6px}
-.big a{color:var(--gold);font-weight:700;text-decoration:none;margin-top:auto}
-.big a:hover{text-decoration:underline}
-.list{display:grid;gap:0;background:#fff;border-radius:24px;padding:8px 28px}
-.list div{padding:20px 0;border-bottom:1px solid var(--line)}
-.list div:last-child{border-bottom:0}
-.list p{color:var(--mute);font-size:16px;margin-top:4px}
-@media(max-width:820px){.svc .grid{grid-template-columns:minmax(0,1fr)}.list{padding:4px 22px}}
+.metrics{background:var(--s1);border-bottom:1px solid var(--line);padding:26px max(5vw,20px)}
+.metrics .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.m{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--s2)}
+.m b{display:block;font:700 18px/1.2 "Plus Jakarta Sans",sans-serif;color:var(--gold);white-space:nowrap}
+.m span{font-size:13px;color:var(--mute)}
+.m .mono{font-size:12px;overflow-wrap:anywhere}
+@media(max-width:900px){.metrics .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.m{flex-direction:column;align-items:flex-start;gap:10px}}
 </style>
-<section class="sec svc" id="layanan">
+<section class="metrics" id="kualitas" aria-label="Spesifikasi kualitas air">
  <div class="wrap">
-  <div class="head"><span class="kicker">Layanan</span><h2>Satu sumber air untuk banyak kebutuhan</h2></div>
-  <div class="grid">
-   <article class="big">
-    <h3>Hotel, restoran, kafe, dan katering</h3>
-    <p>Rasa kopi, teh, kuah, dan es batu ikut ditentukan oleh air yang dipakai. Air dengan TDS rendah membantu hasil seduhan lebih konsisten dari hari ke hari.</p>
-    <ul><li>Dokumen vendor dan sertifikat halal siap dilampirkan</li><li>Pengantaran terjadwal, stok Jumat disiapkan sejak Kamis</li><li>Bisa dicoba dulu di dapur Anda sebelum berlangganan</li></ul>
-    <a href="#uji-coba">Ajukan uji coba produk →</a>
+  <div class="m"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><div><b>TDS 3 ppm</b><span>Zat terlarut rendah</span></div></div>
+  <div class="m"><span class="dot"><svg class="ico"><use href="#i-flask"/></svg></span><div><b>pH 7,5</b><span>Seimbang &amp; segar</span></div></div>
+  <div class="m"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><b>Halal resmi</b><span>Halal Indonesia</span></div></div>
+  <div class="m"><span class="dot"><svg class="ico"><use href="#i-layers"/></svg></span><div><b>6 tahap RO</b><span>Hydro Purification</span></div></div>
+ </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.why .head{margin:0;position:sticky;top:100px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.feat{display:flex;gap:16px;align-items:flex-start}
+.seal{margin:12px 0 0;border:1px solid var(--line2);border-radius:var(--r2);overflow:hidden;background:var(--s1)}
+.seal img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 20%}
+.seal figcaption{display:flex;gap:10px;align-items:center;padding:14px 16px;font-size:14px;color:var(--mute)}
+.seal figcaption svg{color:var(--gold)}
+.feat h3{margin-bottom:6px}
+@media(max-width:820px){.why{grid-template-columns:minmax(0,1fr)}.why .head{position:static}}
+@media(max-width:560px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+ <div class="wrap why">
+  <div class="head"><span class="label">Kenapa Hydro Pilarmas</span><h2>Kualitas yang bisa dicek, bukan cuma janji</h2><p>Angka kualitas kami ukur berkala, prosesnya tertutup, dan setiap galon dikirim bersegel.</p><figure class="seal"><img src="tutup.webp" alt="Tutup galon Hydro Pilarmas bersegel dengan stiker TDS 3 dan pH 7,5" width="800" height="752" loading="lazy"><figcaption><svg class="ico"><use href="#i-shield"/></svg>Tutup bersegel dengan stiker Hydro Pilarmas di setiap galon</figcaption></figure></div>
+  <div class="g2">
+   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><div><h3>Murni</h3><p>Filtrasi berlapis dan membran RO menurunkan TDS sampai sekitar 3 ppm.</p></div></div>
+   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><h3>Higienis</h3><p>Galon dicuci di zona terpisah, diisi di ruang tertutup, lalu disegel.</p></div></div>
+   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-cal"/></svg></span><div><h3>Antar terjadwal</h3><p>Sabtu sampai Kamis. Stok untuk hari Jumat disiapkan sejak Kamis.</p></div></div>
+   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-doc"/></svg></span><div><h3>Dokumen vendor siap</h3><p>Sertifikat halal dan profil usaha siap dilampirkan untuk mitra usaha.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s}
+.st{position:relative;background:var(--s2);border:1px solid var(--line);border-radius:var(--r2);padding:22px 22px 24px}
+.st .n{display:block;font-size:13px;color:var(--gold);margin-bottom:14px}
+.st h3{margin-bottom:6px}
+.st p{color:var(--mute);font-size:14.5px}
+.st::after{content:"";position:absolute;left:22px;right:22px;top:46px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="proses">
+ <div class="wrap">
+  <div class="head"><span class="label">Hydro Purification System</span><h2>6 tahap dari air baku sampai segel</h2></div>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<style>
+.zgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.z{border-radius:var(--r2);padding:22px;border:1px solid var(--line);background:linear-gradient(180deg,var(--s2),var(--s1))}
+.z .mono{display:block;color:var(--gold);font-size:13px;margin-bottom:12px}
+.z p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.photo-note{margin-top:16px;font-size:13px;color:var(--dim)}
+@media(max-width:900px){.zgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.zgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+ <div class="wrap">
+  <div class="head"><span class="label">Fasilitas &amp; operasional</span><h2>4 zona kerja terpisah</h2><p>Galon bersih tidak pernah bercampur dengan galon kosong, dari pengolahan sampai armada berangkat.</p></div>
+  <div class="zgrid" id="zones"></div>
+  <p class="photo-note">Foto fasilitas asli akan ditambahkan di bagian ini.</p>
+ </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.9fr);gap:14px}
+.prio{background:linear-gradient(160deg,#13325B,var(--s2) 60%);border:1px solid var(--gold);border-radius:var(--r2);padding:28px;display:flex;flex-direction:column;gap:14px}
+.prio .label{align-self:flex-start}
+.prio h3{font-size:24px;line-height:1.2}
+.prio ul,.sv ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--mute);font-size:14.5px}
+.prio li,.sv li{display:flex;gap:10px;align-items:flex-start}
+.prio li svg,.sv li svg{width:18px;height:18px;color:var(--gold);margin-top:2px}
+.prio .btn{margin-top:auto;align-self:stretch}
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sv{display:flex;flex-direction:column;gap:10px}
+.sv p{flex:1}
+
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.others{grid-template-columns:minmax(0,1fr)}.sv .btn{align-self:stretch}}
+</style>
+<section class="band alt" id="layanan">
+ <div class="wrap">
+  <div class="head"><span class="label">Layanan per kebutuhan</span><h2>Satu sumber air untuk semua sektor</h2></div>
+  <div class="svc">
+   <article class="prio">
+    <span class="label">Prioritas B2B &amp; Horeca</span>
+    <h3>Hotel, restoran, kafe &amp; katering</h3>
+    <ul><li><svg class="ico"><use href="#i-check"/></svg>Air TDS rendah untuk seduhan dan masakan yang konsisten</li><li><svg class="ico"><use href="#i-check"/></svg>Dokumen vendor &amp; sertifikat halal siap</li><li><svg class="ico"><use href="#i-check"/></svg>Uji coba produk di lokasi Anda</li></ul>
+    <a class="btn btn-line" href="#uji-coba">Ajukan uji coba<svg class="ico"><use href="#i-arrow"/></svg></a>
    </article>
-   <div class="list">
-    <div><h3>Kantor dan instansi</h3><p>Antar rutin tiap minggu dengan pencatatan tukar galon yang rapi.</p></div>
-    <div><h3>Sekolah dan lembaga</h3><p>Jadwal antar menyesuaikan jam sekolah, segel dicek saat serah terima.</p></div>
-    <div><h3>Warung dan reseller</h3><p>Pasokan stabil untuk dijual kembali. Skema mitra kami jelaskan langsung.</p></div>
-    <div><h3>Rumah tangga</h3><p>Pesan kapan saja, atau atur langganan mingguan supaya tidak perlu ingat-ingat.</p></div>
-   </div>
+   <div class="others" id="others"></div>
   </div>
  </div>
 </section>
 
 <style>
-.order .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
-.how{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:22px}
-.how li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
-.how span{width:44px;height:44px;border-radius:50%;border:2px solid var(--blue);color:var(--blue);font-weight:800;display:grid;place-items:center}
-.how p{color:var(--mute);font-size:16px;margin-top:2px}
-.note{background:var(--soft);border-radius:24px;padding:clamp(26px,3.5vw,40px);align-self:start}
-.note h3{font-size:22px;margin-bottom:10px}
-.note p{color:var(--mute)}
-.note p+p{margin-top:12px}
-.hours{margin-top:22px;border-top:1px solid var(--line)}
-.hours div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
-.hours b{white-space:nowrap}
-@media(max-width:820px){.order .wrap{grid-template-columns:minmax(0,1fr)}}
+.order{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.ol li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.ol li:last-child{border-bottom:1px solid var(--line)}
+.ol .dot{font-size:14px}
+.ol p{color:var(--mute);font-size:14.5px;margin-top:2px}
+.subs{background:var(--s1);border:1px solid var(--line2);border-radius:20px;padding:clamp(24px,3vw,34px);display:grid;gap:14px}
+.subs .label{justify-self:start}
+.subs h3{font-size:24px;line-height:1.2}
+.subs>p{color:var(--mute)}
+.subs ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--mute);font-size:14.5px}
+.subs li{display:flex;gap:10px}
+.subs li svg{width:18px;height:18px;color:var(--gold);margin-top:2px}
+.hint{color:var(--mute);font-size:14.5px;padding-top:12px;border-top:1px solid var(--line)}
+.hint b{color:var(--gold);font-weight:600}
+@media(max-width:820px){.order{grid-template-columns:minmax(0,1fr)}.subs .btn{justify-self:stretch}}
 </style>
-<section class="sec order" id="pesan">
- <div class="wrap">
+<section class="band" id="cara-pesan">
+ <div class="wrap order">
   <div>
-   <span class="kicker">Cara pesan</span>
-   <h2>Pesan galon cukup lewat chat</h2>
-   <ol class="how">
-    <li><span>1</span><div><h3>Kirim pesan WhatsApp</h3><p>Ke nomor 0813-9522-476.</p></div></li>
-    <li><span>2</span><div><h3>Sebutkan alamat dan jumlah galon</h3><p>Kami konfirmasi jadwal antarnya.</p></div></li>
-    <li><span>3</span><div><h3>Galon diantar</h3><p>Galon kosong langsung ditukar dan dicatat. Segel kita cek bersama saat serah terima.</p></div></li>
+   <div class="head" style="margin:0"><span class="label">Pesan gampang</span><h2>Cukup 3 langkah</h2></div>
+   <ol class="ol">
+    <li><span class="dot mono">1</span><div><h3>Chat WhatsApp</h3><p>Kirim pesan ke <span class="mono">0813-9522-476</span>.</p></div></li>
+    <li><span class="dot mono">2</span><div><h3>Sebutkan alamat &amp; jumlah galon</h3><p>Kami konfirmasi jadwal antarnya.</p></div></li>
+    <li><span class="dot mono">3</span><div><h3>Galon diantar</h3><p>Galon kosong langsung ditukar dan dicatat.</p></div></li>
    </ol>
   </div>
-  <aside class="note">
-   <h3>Mau diantar rutin tiap minggu?</h3>
-   <p>Sebut "langganan" saat chat, lalu pilih hari antar dan jumlah galonnya. Jadwal bisa diubah kapan saja.</p>
-   <div class="hours">
-    <div><span>Sabtu – Kamis</span><b>09.00 – 16.00 WIB</b></div>
-    <div><span>Jumat</span><b>Libur</b></div>
-    <div><span>Wilayah antar</span><b>Kota &amp; Kab. Sukabumi</b></div>
-   </div>
-  </aside>
+  <div class="subs">
+   <span class="label">Langganan mingguan</span>
+   <h3>Tidak perlu ingat-ingat pesan galon lagi</h3>
+   <p>Pilih hari antar dan jumlah galon, kami datang rutin setiap minggu.</p>
+   <ul><li><svg class="ico"><use href="#i-check"/></svg>Cocok untuk rumah, kantor dan sekolah</li><li><svg class="ico"><use href="#i-check"/></svg>Jadwal bisa diubah lewat WhatsApp</li><li><svg class="ico"><use href="#i-check"/></svg>Segel dicek bersama saat serah terima</li></ul>
+   <p class="hint">Cukup sebut <b>"langganan"</b> saat chat pemesanan.</p>
+  </div>
  </div>
 </section>
 
 <style>
-.trial{background:var(--navy);color:#fff}
-.trial .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
-.trial h2{color:#fff}
-.trial .lead{color:#C9D6EA;margin-top:14px}
-.trial ol{margin:26px 0 0;padding-left:22px;color:#E4ECF7;display:grid;gap:10px}
-.trial ol b{color:#fff}
-.form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(24px,3.5vw,36px);display:grid;gap:16px}
-.form h3{font-size:22px}
+.trial{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.tl{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px}
+.tl li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.tl p{color:var(--mute);font-size:14.5px}
+.form{background:var(--s2);border:1px solid var(--line2);border-radius:20px;padding:clamp(22px,3vw,32px);display:grid;gap:16px}
+.form h3{font-size:21px}
 .r2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-label{display:grid;gap:6px;font-size:15px;font-weight:600;color:var(--navy)}
-input,select{font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
-input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,95,200,.15)}
-.err{color:#B3261E;font-size:15px;min-height:1.2em}
-.out{display:none;background:#EAF6EF;border-radius:14px;padding:16px;font-size:15px;color:var(--ink)}
+label{display:grid;gap:7px;font-size:13.5px;font-weight:600;color:var(--mute)}
+input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--s0);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;width:100%;transition:border-color .15s,box-shadow .15s}
+input::placeholder{color:#5E80A6}
+input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.err{color:#F2A7A0;font-size:14px;min-height:1.2em}
+.out{display:none;border:1px solid rgba(22,163,74,.5);background:rgba(21,128,61,.12);border-radius:12px;padding:16px;font-size:14.5px;color:var(--mute)}
 .out.on{display:grid;gap:12px}
 .form .btn{justify-self:start}
-@media(max-width:820px){.trial .wrap{grid-template-columns:minmax(0,1fr)}.form .btn{justify-self:stretch}}
+@media(max-width:820px){.trial{grid-template-columns:minmax(0,1fr)}.form .btn{justify-self:stretch}}
 @media(max-width:480px){.r2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec trial" id="uji-coba">
- <div class="wrap">
+<section class="band alt" id="uji-coba">
+ <div class="wrap trial">
   <div>
-   <span class="kicker">Untuk usaha</span>
-   <h2>Coba dulu di dapur Anda</h2>
-   <p class="lead">Tim purchasing dan F&amp;B bisa menilai sendiri kualitas airnya sebelum memutuskan.</p>
-   <ol>
-    <li><b>Konsultasi kebutuhan</b>, termasuk perkiraan galon per minggu.</li>
-    <li><b>Uji coba produk</b> diantar ke lokasi Anda.</li>
-    <li><b>Penawaran dan dokumen</b>: sertifikat halal dan profil usaha.</li>
-    <li><b>Pasokan rutin</b> terjadwal Sabtu–Kamis.</li>
+   <div class="head" style="margin:0"><span class="label">Hotel · restoran · kafe · katering</span><h2>Coba dulu, baru putuskan</h2><p>Tim purchasing dan F&amp;B bisa menilai kualitas air di dapur sendiri sebelum berkomitmen.</p></div>
+   <ol class="tl">
+    <li><span class="dot mono">1</span><div><h3>Konsultasi kebutuhan</h3><p>Estimasi galon mingguan dan jadwal antar.</p></div></li>
+    <li><span class="dot mono">2</span><div><h3>Uji coba produk</h3><p>Sampel diantar ke lokasi Anda.</p></div></li>
+    <li><span class="dot mono">3</span><div><h3>Penawaran &amp; dokumen</h3><p>Sertifikat halal dan profil usaha.</p></div></li>
+    <li><span class="dot mono">4</span><div><h3>Pasokan rutin</h3><p>Antar terjadwal Sabtu–Kamis.</p></div></li>
    </ol>
   </div>
   <form class="form" id="f" novalidate>
    <h3>Ajukan uji coba</h3>
    <div class="r2">
-    <label for="fn">Nama Anda<input id="fn" autocomplete="name"></label>
-    <label for="fu">Nama usaha<input id="fu" autocomplete="organization"></label>
+    <label for="fn">Nama Anda<input id="fn" autocomplete="name" placeholder="Nama lengkap"></label>
+    <label for="fu">Nama usaha<input id="fu" autocomplete="organization" placeholder="mis. Kafe Senja"></label>
    </div>
    <div class="r2">
     <label for="fj">Jenis usaha<select id="fj"><option>Hotel</option><option>Restoran</option><option>Kafe</option><option>Katering</option><option>Kantor / instansi</option><option>Sekolah</option><option>Lainnya</option></select></label>
-    <label for="fg">Perkiraan galon per minggu<input id="fg" inputmode="numeric" placeholder="misalnya 20"></label>
+    <label for="fg">Estimasi galon / minggu<input id="fg" inputmode="numeric" placeholder="mis. 20"></label>
    </div>
-   <label for="fa">Alamat usaha<input id="fa" autocomplete="street-address"></label>
+   <label for="fa">Alamat usaha<input id="fa" autocomplete="street-address" placeholder="Jalan, kelurahan, kecamatan"></label>
    <p class="err" id="ferr" aria-live="polite"></p>
-   <button class="btn btn-wa" type="submit"><svg class="wa-i"><use href="#wa"/></svg>Lanjut ke WhatsApp</button>
-   <div class="out" id="fout" aria-live="polite"><span>Pesannya sudah kami susun. Ketuk tombol di bawah untuk mengirimnya ke WhatsApp 0813-9522-476.</span><a class="btn btn-wa" id="fgo" href="#" target="_blank" rel="noopener"><svg class="wa-i"><use href="#wa"/></svg>Kirim lewat WhatsApp</a></div>
+   <button class="btn btn-wa" type="submit"><svg class="ico"><use href="#i-wa"/></svg>Lanjut ke WhatsApp</button>
+   <div class="out" id="fout" aria-live="polite"><span>Pesan Anda sudah disiapkan. Ketuk tombol di bawah untuk mengirimnya ke WhatsApp <span class="mono">0813-9522-476</span>.</span><a class="btn btn-wa" id="fgo" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Kirim lewat WhatsApp</a></div>
   </form>
  </div>
 </section>
 
 <style>
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq details:first-child{border-top:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;color:var(--navy)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1;font-weight:500}
-.faq details[open] summary::after{content:"−"}
-.faq details p{color:var(--mute);padding-bottom:20px}
-@media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+.legal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hours{margin-top:24px;border-top:1px solid var(--line)}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.hours b{color:var(--ink);font-weight:600;white-space:nowrap}
+.cert{position:relative;border-radius:20px;padding:clamp(24px,3vw,34px);background:linear-gradient(160deg,#13325B,var(--s1));border:1px solid var(--gold);display:grid;gap:8px;overflow:hidden}
+.cert::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(229,185,76,.25)}
+.cert small{color:var(--mute);font-size:13.5px}
+.cert b{font-size:clamp(20px,2.4vw,26px);color:var(--gold);overflow-wrap:anywhere;letter-spacing:.02em}
+.cert .btn{justify-self:start;margin-top:12px}
+@media(max-width:820px){.legal{grid-template-columns:minmax(0,1fr)}.cert .btn{justify-self:stretch}}
 </style>
-<section class="sec faq" id="faq">
- <div class="wrap">
-  <div><span class="kicker">FAQ</span><h2>Yang sering ditanyakan</h2></div>
+<section class="band">
+ <div class="wrap legal">
   <div>
-   <details open><summary>Bagaimana cara tukar galon?</summary><p>Saat galon baru diantar, galon kosong Anda langsung ditukar dan dicatat oleh kurir.</p></details>
-   <details><summary>Apakah ada minimal pemesanan?</summary><p>Ketentuan jumlah pesanan dan jadwal antar kami jelaskan langsung lewat WhatsApp, menyesuaikan lokasi Anda.</p></details>
-   <details><summary>Bagaimana kalau segel galon rusak?</summary><p>Jangan diterima. Segel dicek bersama saat serah terima, dan galon diganti dengan yang segelnya utuh.</p></details>
-   <details><summary>Kenapa hari Jumat libur?</summary><p>Kami beroperasi Sabtu sampai Kamis. Setiap Kamis kami mengingatkan pelanggan untuk menyiapkan stok sampai Sabtu.</p></details>
-   <details><summary>Bagaimana cara jadi mitra warung?</summary><p>Kirim pesan "MITRA" ke WhatsApp 0813-9522-476. Skema kemitraannya kami jelaskan langsung.</p></details>
-   <details><summary>Bisa minta dokumen untuk registrasi vendor?</summary><p>Bisa. Kami siapkan salinan sertifikat halal dan company profile untuk kebutuhan registrasi vendor.</p></details>
+   <div class="head" style="margin:0"><span class="label">Legalitas &amp; jam operasional</span><h2>Resmi, terjadwal, mudah dihubungi</h2></div>
+   <div class="hours">
+    <div>Sabtu – Kamis <b class="mono">09.00 – 16.00 WIB</b></div>
+    <div>Jumat <b>Libur</b></div>
+    <div>Wilayah antar <b>Kota &amp; Kab. Sukabumi</b></div>
+   </div>
+  </div>
+  <div class="cert">
+   <small>Sertifikat Halal Indonesia</small>
+   <b class="mono">ID32110084882421026</b>
+   <small>Atas nama Hydro Pilarmas · terbit 29 Oktober 2026</small>
+   <small>Salinan sertifikat dan company profile tersedia untuk registrasi vendor.</small>
   </div>
  </div>
 </section>
 
 <style>
-.end{background:var(--soft);text-align:center}
-.end h2{max-width:20ch;margin:0 auto 14px}
-.end p{color:var(--mute)}
-.end .cta{justify-content:center}
-.foot{background:var(--navy);color:#C9D6EA;padding:48px max(5vw,20px) 40px;font-size:15px}
+.faq .wrap{max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:600 16px/1.4 "Plus Jakarta Sans",sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translate(-3px,-3px);transition:transform .15s}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{color:var(--mute);padding:0 0 20px;max-width:68ch}
+</style>
+<section class="band alt faq" id="faq">
+ <div class="wrap">
+  <div class="head"><span class="label">FAQ</span><h2>Pertanyaan yang sering muncul</h2></div>
+  <div id="faqs"></div>
+ </div>
+</section>
+
+<style>
+.final{text-align:center;background:radial-gradient(60% 120% at 50% 0%,rgba(30,115,232,.2),transparent 70%),var(--s0)}
+.final h2{font-size:clamp(30px,4vw,46px);margin:16px auto 12px;max-width:18ch}
+.final p{color:var(--mute)}
+.final .cta{justify-content:center}
+.foot{background:#040E1D;border-top:1px solid var(--line);padding:44px max(5vw,20px) 96px;font-size:14px;color:var(--mute)}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
-.foot h4{margin:0 0 10px;color:#fff;font-size:15px}
-.foot a{color:#fff}
-.foot .logo{color:#fff;margin-bottom:12px}
-.foot .logo svg{fill:#6FB0FF}
-.copy{max-width:1120px;margin:36px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#8FA6C4}
+.foot h4{margin:0 0 12px;color:var(--ink);font:700 14px "Plus Jakarta Sans",sans-serif}
+.foot p{display:flex;gap:10px;margin-bottom:8px}
+.foot p svg{width:18px;height:18px;color:var(--gold);margin-top:2px}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--gold)}
+.copy{max-width:1160px;margin:32px auto 0;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 0 4px rgba(21,128,61,.25);transition:background .15s}
+.fab:hover{background:var(--wa2)}
+.fab svg{width:28px;height:28px}
 @media(max-width:820px){.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec end">
+<section class="band final">
  <div class="wrap">
-  <h2>Stok galon mulai menipis? Pesan sekarang.</h2>
-  <p>WhatsApp 0813-9522-476 · Sabtu–Kamis, 09.00–16.00 WIB</p>
-  <div class="cta"><a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="wa-i"><use href="#wa"/></svg>Pesan lewat WhatsApp</a></div>
+  <span class="label">Siap diantar</span>
+  <h2>Pesan galon Hydro Pilarmas sekarang</h2>
+  <p>WhatsApp <span class="mono">0813-9522-476</span> · Sabtu–Kamis 09.00–16.00 WIB</p>
+  <div class="cta"><a class="btn btn-wa" data-wa="Halo Hydro Pilarmas, saya mau pesan galon 19 L." href="#"><svg class="ico"><use href="#i-wa"/></svg>Pesan via WhatsApp</a><a class="btn btn-line" href="#uji-coba">Uji coba untuk usaha<svg class="ico"><use href="#i-arrow"/></svg></a></div>
  </div>
 </section>
 <footer class="foot">
  <div class="wrap">
-  <div><a class="logo" href="#top"><svg><use href="#drops"/></svg><b>HYDRO</b><span>PILARMAS</span></a><p>Highly Purified Water. Unit usaha Pilar Mas Group.<br>Halal Indonesia ID32110084882421026</p></div>
-  <div><h4>Alamat</h4><p>Kawasan Pilar Mas, Jl. Jembatan Merah, Baros, Kota Sukabumi 43161</p></div>
-  <div><h4>Kontak</h4><p>WhatsApp 0813-9522-476<br>hydropilarmas@gmail.com<br>Instagram <a href="https://www.instagram.com/hydro.pilarmas/">@hydro.pilarmas</a></p></div>
-  <div><h4>Jam operasional</h4><p>Sabtu–Kamis, 09.00–16.00 WIB<br>Jumat libur</p></div>
+  <div><a class="brand" href="#top" style="margin-bottom:14px"><span class="mark"><svg><use href="#i-logo"/></svg></span><span><b>HYDRO</b><small>PILARMAS</small></span></a><p style="display:block">Highly Purified Water. Unit usaha Pilar Mas Group untuk air minum isi ulang galon 19 L di Sukabumi.</p></div>
+  <div><h4>Alamat</h4><p><svg class="ico"><use href="#i-pin"/></svg><span>Kawasan Pilar Mas, Jl. Jembatan Merah, Baros, Kota Sukabumi 43161</span></p></div>
+  <div><h4>Kontak</h4><p><svg class="ico"><use href="#i-wa"/></svg><span class="mono">0813-9522-476</span></p><p><svg class="ico"><use href="#i-mail"/></svg><span>hydropilarmas@gmail.com</span></p><p><svg class="ico"><use href="#i-ig"/></svg><a href="https://www.instagram.com/hydro.pilarmas/">@hydro.pilarmas</a></p></div>
+  <div><h4>Jam operasional</h4><p><svg class="ico"><use href="#i-clock"/></svg><span>Sabtu–Kamis 09.00–16.00 WIB<br>Jumat libur</span></p></div>
  </div>
  <div class="copy">© 2026 Hydro Pilarmas · Pilar Mas Group</div>
 </footer>
 
 <script>
 {
-const wa=t=>'https://wa.me/628139522476?text='+encodeURIComponent(t);
+const WA='628139522476';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const ck='<svg class="ico"><use href="#i-check"/></svg>';
+const waIco='<svg class="ico"><use href="#i-wa"/></svg>';
+
+const steps=[['Air baku tertutup','Ditampung dan dialirkan dalam sistem tertutup.'],['Penyaringan awal','Menahan partikel kasar dan endapan.'],['Filtrasi media','Menjernihkan serta menetralkan bau dan rasa.'],['Filtrasi halus','Menyaring partikel mikro sebelum RO.'],['Membran RO','Menurunkan TDS sampai sekitar 3 ppm.'],['Pengisian & segel','Diisi di ruang tertutup lalu disegel.']];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="st"><span class="n mono">Tahap 0${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+const zones=[['Pengolahan terpadu','Seluruh tahap purifikasi berjalan di satu jalur.'],['Pencucian galon','Galon kosong dicuci terpisah sebelum diisi.'],['Pengisian & segel','Pengisian higienis lalu disegel rapat.'],['Penyimpanan & muat pagi','Galon siap kirim ditata rapi untuk armada.']];
+document.getElementById('zones').innerHTML=zones.map((z,i)=>`<div class="z"><span class="mono">Zona 0${i+1}</span><h3>${z[0]}</h3><p>${z[1]}</p></div>`).join('');
+
+const others=[['Kantor & instansi','Antar rutin tiap minggu, pencatatan tukar galon rapi, dan pengingat stok sebelum Jumat.','Halo Hydro Pilarmas, saya ingin pasokan galon rutin untuk kantor.','Atur pasokan kantor'],['Sekolah & lembaga','Air minum higienis, jadwal antar menyesuaikan jam sekolah, segel dicek saat serah terima.','Halo Hydro Pilarmas, saya ingin pasokan galon untuk sekolah.','Atur pasokan sekolah'],['Warung & reseller','Pasokan stabil, produk halal terukur, dan skema mitra dijelaskan langsung lewat WhatsApp.','Halo Hydro Pilarmas, saya tertarik jadi MITRA warung/reseller.','Jadi mitra'],['Rumah tangga','Pesan kapan saja lewat WhatsApp, bisa langganan mingguan, galon kosong langsung ditukar.','Halo Hydro Pilarmas, saya mau pesan galon untuk rumah.','Pesan untuk rumah']];
+document.getElementById('others').innerHTML=others.map(o=>`<article class="card sv"><h3>${o[0]}</h3><p>${o[1]}</p></article>`).join('');
+
+const faqs=[['Bagaimana cara tukar galon?','Saat galon baru diantar, galon kosong Anda langsung ditukar dan dicatat oleh kurir.'],['Apakah ada minimal pemesanan?','Ketentuan jumlah pesanan dan jadwal antar kami jelaskan langsung lewat WhatsApp sesuai lokasi Anda.'],['Bagaimana kalau segel galon rusak?','Jangan diterima. Segel dicek bersama saat serah terima, dan galon diganti dengan yang segelnya utuh.'],['Kenapa hari Jumat libur?','Operasional kami Sabtu sampai Kamis. Setiap Kamis kami ingatkan pelanggan menyiapkan stok sampai Sabtu.'],['Bagaimana cara jadi mitra warung?','Kirim pesan MITRA ke WhatsApp 0813-9522-476, skema mitra kami jelaskan langsung.'],['Bisa minta dokumen untuk registrasi vendor?','Bisa. Kami siapkan salinan sertifikat halal dan company profile untuk kebutuhan registrasi vendor.']];
+document.getElementById('faqs').innerHTML=faqs.map((q,i)=>`<details${i===0?' open':''}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
 for(const a of document.querySelectorAll('[data-wa]')){a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'}
+
+const mb=document.getElementById('mb'),dr=document.getElementById('dr');
+mb.addEventListener('click',()=>{const on=dr.classList.toggle('on');mb.setAttribute('aria-expanded',on)});
+for(const a of dr.querySelectorAll('a'))a.addEventListener('click',()=>{dr.classList.remove('on');mb.setAttribute('aria-expanded','false')});
+
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
@@ -346,7 +456,8 @@ document.getElementById('f').addEventListener('submit',e=>{
  const err=document.getElementById('ferr'),out=document.getElementById('fout');
  if(miss.length){err.textContent='Mohon isi '+miss.join(', ')+'.';out.classList.remove('on');return}
  err.textContent='';
- document.getElementById('fgo').href=wa(`Halo Hydro Pilarmas, saya ingin mengajukan uji coba.\nNama: ${v('fn')}\nUsaha: ${v('fu')} (${v('fj')})\nPerkiraan: ${v('fg')||'-'} galon/minggu\nAlamat: ${v('fa')}`);
+ const msg=`Halo Hydro Pilarmas, saya ingin mengajukan UJI COBA.\nNama: ${v('fn')}\nUsaha: ${v('fu')} (${v('fj')})\nEstimasi: ${v('fg')||'-'} galon/minggu\nAlamat: ${v('fa')}`;
+ document.getElementById('fgo').href=wa(msg);
  out.classList.add('on');
 });
 }
