@@ -1,0 +1,14 @@
+# Situs hydropilarmas.com (ditambahkan ke /etc/caddy/Caddyfile)
+www.hydropilarmas.com {
+	redir https://hydropilarmas.com{uri} permanent
+}
+
+hydropilarmas.com {
+	root * /var/www/hydropilarmas.com
+	@hidden path /.git* /README.md /deploy/*
+	respond @hidden 404
+	encode zstd gzip
+	@img path *.webp *.png *.jpg
+	header @img Cache-Control "public, max-age=2592000"
+	file_server
+}

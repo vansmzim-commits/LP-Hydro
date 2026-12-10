@@ -13,14 +13,14 @@ Teks ada langsung di `index.html`. Daftar yang berulang (tahap proses, zona, lay
 ada di bagian `<script>` paling bawah, dalam array `steps`, `zones`, `others`, `faqs`.
 Nomor WhatsApp diatur di konstanta `WA` (format 628...).
 
-## Deploy ke VPS (116.212.72.79, nginx)
+## Deploy ke VPS (116.212.72.79, Caddy)
+VPS memakai Caddy sebagai web server (HTTPS otomatis). Blok situs ada di
+`deploy/Caddyfile-hydropilarmas` dan ditambahkan ke `/etc/caddy/Caddyfile`.
+
+Update website setelah ada perubahan di repo:
 ```
-sudo mkdir -p /var/www/hydropilarmas.com
-sudo git clone https://github.com/vansmzim-commits/LP-Hydro.git /var/www/hydropilarmas.com   # pertama kali
-cd /var/www/hydropilarmas.com && sudo git pull          # update berikutnya
-sudo cp deploy/nginx-hydropilarmas.conf /etc/nginx/sites-available/hydropilarmas.com
-sudo ln -sf /etc/nginx/sites-available/hydropilarmas.com /etc/nginx/sites-enabled/
-sudo nginx -t && sudo systemctl reload nginx
-sudo certbot --nginx -d hydropilarmas.com -d www.hydropilarmas.com --redirect
+cd /var/www/hydropilarmas.com && sudo git pull
 ```
-Konfigurasi ini hanya untuk domain hydropilarmas.com dan tidak menyentuh situs lain di VPS.
+Tidak perlu reload Caddy untuk perubahan isi halaman.
+
+`deploy/nginx-hydropilarmas.conf` hanya cadangan bila suatu saat pindah ke nginx.
