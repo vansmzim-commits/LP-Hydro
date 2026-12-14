@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jadi Mitra Warung Hydro Pilarmas · Untung Rp3.000 per galon</title>
-<meta name="description" content="Program mitra warung Hydro Pilarmas Sukabumi: ambil Rp7.000, jual Rp10.000, stok diantar ke warung. Daftar lewat form, tim kami survei ke lokasi.">
+<title>Jadi Mitra Warung Hydro Pilarmas · Sukabumi</title>
+<meta name="description" content="Program mitra warung Hydro Pilarmas Sukabumi: stok galon diantar ke warung, tukar galon merek apa pun, untung Rp3.000 per galon. Daftar lewat form, tim kami survei ke lokasi.">
 <meta name="theme-color" content="#061428">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,6 +121,16 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
 .fab svg{width:28px;height:28px}
 @media(max-width:860px){.hero .wrap,.calc,.trial{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.cta .btn,.form .btn{flex:1 1 220px;justify-self:stretch}}
 @media(max-width:480px){.r2{grid-template-columns:minmax(0,1fr)}.price{grid-template-columns:repeat(3,minmax(0,1fr));padding:16px 10px}}
+.shot{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--gold);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.quote{border-left:3px solid var(--gold);padding:6px 0 6px clamp(18px,3vw,30px);display:grid;gap:14px;font-size:17px;color:var(--mute)}
+.quote i{color:var(--ink)}
+.quote .punch{color:var(--ink);font:700 clamp(19px,2.2vw,23px)/1.35 "Plus Jakarta Sans",sans-serif}
+.day{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.day div{border-top:2px solid var(--gold);padding-top:16px;display:grid;gap:8px}
+.day p{color:var(--mute);font-size:14.5px}
+@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}.day{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.day{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="top"><div class="wrap">
  <a class="brand" href="/" aria-label="Hydro Pilarmas, beranda"><span class="mark"><svg><use href="#i-logo"/></svg></span><span><b>HYDRO</b><small>PILARMAS</small></span></a>
@@ -130,42 +140,58 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
 <section class="hero" id="top"><div class="wrap">
  <div>
   <span class="label">Program Mitra Warung · Sukabumi</span>
-  <h1>Warung ramai, <span class="gold">stok aman.</span> Untung dari setiap galon.</h1>
-  <p class="lead">Tetangga Anda butuh air minum setiap hari. Jadikan warung Anda tempat mereka beli galon Hydro Pilarmas — stok kami antar, Anda tinggal jual.</p>
-  <div class="cta"><a class="btn btn-wa" href="#daftar"><svg class="ico"><use href="#i-wa"/></svg>Daftar jadi mitra</a><a class="btn btn-line" href="#hitung">Hitung untungnya<svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  <h1>Tetangga Anda pasti beli air galon minggu ini. <span class="gold">Di warung siapa?</span></h1>
+  <p class="lead">Galon itu belanjaan rutin. Warung yang selalu punya stok jadi tempat tetangga mampir tiap minggu, dan sekalian beli kopi, gula, gas, atau jajan anak. Jadikan warung Anda tempat itu bersama Hydro Pilarmas.</p>
+  <div class="cta"><a class="btn btn-wa" href="#daftar"><svg class="ico"><use href="#i-wa"/></svg>Daftar jadi mitra</a><a class="btn btn-line" href="#cerita">Lihat cara kerjanya<svg class="ico"><use href="#i-arrow"/></svg></a></div>
  </div>
- <div class="price">
-  <div><small>Harga mitra</small><b>Rp7.000</b></div>
-  <div><small>Harga jual</small><b>Rp10.000</b></div>
-  <div><small>Untung Anda</small><b class="g">Rp3.000</b></div>
-  <p>per galon 19 L · harga jual sama dengan harga antar kami, jadi Anda tidak bersaing dengan Hydro</p>
+ <figure class="shot"><img src="mitra-warung.webp" alt="Pemilik warung mitra Hydro Pilarmas di depan rak galon Hydro" width="900" height="899"></figure>
+</div></section>
+
+<section class="band" id="cerita"><div class="wrap story">
+ <div class="head" style="margin:0"><span class="label">Kenal situasi ini?</span><h2>Satu galon kosong bisa memindahkan pelanggan</h2></div>
+ <div class="quote">
+  <p>Sore hari, Bu Ani datang: <i>"Galon ada, Bu?"</i> Stok habis. Bu Ani jalan ke warung sebelah, dan minyak goreng, telur, serta kopi yang tadinya mau dibeli ikut pindah ke sana.</p>
+  <p>Minggu depan, Bu Ani langsung ke warung sebelah.</p>
+  <p class="punch">Bukan galonnya yang mahal. Kehilangan pelanggan rutinnya yang mahal.</p>
  </div>
 </div></section>
 
-<section class="band"><div class="wrap">
- <div class="head"><span class="label">Kenapa jadi mitra</span><h2>Modal ringan, laku setiap hari</h2><p>Air minum bukan barang musiman. Begitu tetangga cocok, mereka balik lagi tiap minggu.</p></div>
+<section class="band alt"><div class="wrap">
+ <div class="head"><span class="label">Bersama Hydro</span><h2>Repotnya kami yang urus, untungnya untuk warung Anda</h2></div>
  <div class="grid3">
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><h3>Untung Rp3.000 per galon</h3><p>Ambil Rp7.000, jual Rp10.000. Jual 10 galon sehari, kantong tambahan sekitar Rp780 ribu sebulan.</p></article>
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-cal"/></svg></span><h3>Stok diantar ke warung</h3><p>Tidak perlu jemput ke depot. Armada kami antar Sabtu–Kamis, galon kosong langsung ditukar.</p></article>
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Pembeli kami arahkan ke Anda</h3><p>Warga di sekitar warung yang pesan lewat iklan dan WhatsApp Hydro kami tawarkan beli di warung mitra terdekat.</p></article>
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-layers"/></svg></span><h3>Tukar galon merek apa pun</h3><p>Pembeli datang bawa galon kosong merek lain? Tetap bisa ditukar. Tidak ada pembeli yang Anda tolak.</p></article>
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><h3>Halal dan bersegel</h3><p>Bersertifikat Halal Indonesia, disegel rapat dari pabrik. Anda jual dengan tenang.</p></article>
-  <article class="card"><span class="dot"><svg class="ico"><use href="#i-check"/></svg></span><h3>Didampingi tim lapangan</h3><p>Tim lapangan kami datang ke warung untuk survei lokasi dan membantu menata stok.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-cal"/></svg></span><h3>Stok tidak pernah kosong</h3><p>Armada kami antar galon ke warung Sabtu–Kamis. Pesan stok cukup lewat WhatsApp, galon kosong langsung ditukar.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-layers"/></svg></span><h3>Tidak ada pembeli yang ditolak</h3><p>Tetangga bawa galon kosong merek lain? Tetap bisa ditukar dengan galon berisi air Hydro.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-pin"/></svg></span><h3>Pembeli kami kirim ke warung Anda</h3><p>Warga sekitar yang pesan lewat iklan atau WhatsApp Hydro kami tawarkan untuk ambil di warung mitra terdekat.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><h3>Harga yang mudah ditawarkan</h3><p>Rp10.000 per galon, harga yang sama dengan antar langsung dari kami. Tetangga tidak perlu menimbang-nimbang.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><h3>Air yang bisa dipercaya</h3><p>Bersertifikat Halal Indonesia dan bersegel. Anda menjual dengan tenang, tetangga minum dengan tenang.</p></article>
+  <article class="card"><span class="dot"><svg class="ico"><use href="#i-check"/></svg></span><h3>Ada tim yang mendampingi</h3><p>Tim lapangan kami datang ke warung untuk survei lokasi dan membantu menata stok di awal.</p></article>
  </div>
 </div></section>
 
-<section class="band alt" id="hitung"><div class="wrap calc">
- <div class="head" style="margin:0"><span class="label">Simulasi</span><h2>Berapa tambahan penghasilan warung Anda?</h2><p>Geser sesuai perkiraan galon yang bisa terjual per hari.</p></div>
+<section class="band" id="hitung"><div class="wrap calc">
+ <div>
+  <div class="head" style="margin:0"><span class="label">Untung dua kali</span><h2>Untung dari galonnya, untung lagi dari belanjaan lainnya</h2><p>Setiap galon memberi Anda Rp3.000 (ambil Rp7.000, jual Rp10.000). Tapi nilai terbesarnya: tetangga punya alasan datang ke warung Anda setiap minggu.</p></div>
+ </div>
  <div class="box">
-  <label for="q">Galon terjual per hari: <b class="mono gold" id="qv">10</b><input type="range" id="q" min="1" max="40" value="10"></label>
-  <div class="res"><div><small>Untung per hari</small><b id="rd">Rp30.000</b></div><div><small>Untung per bulan</small><b id="rm">Rp780.000</b></div></div>
-  <p class="note">Hitungan: untung Rp3.000 per galon × 26 hari jualan (Jumat libur antar). Hasil nyata tergantung penjualan warung.</p>
+  <label for="q">Kalau warung Anda menjual <b class="mono gold" id="qv">10</b> galon sehari<input type="range" id="q" min="1" max="40" value="10"></label>
+  <div class="res"><div><small>Tambahan per hari</small><b id="rd">Rp30.000</b></div><div><small>Tambahan per bulan</small><b id="rm">Rp780.000</b></div></div>
+  <p class="note">Dari galon saja, 26 hari jualan sebulan (Jumat libur antar). Belum termasuk belanjaan lain yang ikut dibeli tetangga.</p>
+ </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+ <div class="head"><span class="label">Sehari jadi mitra</span><h2>Begini kira-kira hari Anda</h2></div>
+ <div class="day">
+  <div><span class="mono gold">Pagi</span><h3>Stok datang</h3><p>Kurir Hydro menurunkan galon penuh dan membawa galon kosong. Anda tinggal hitung dan tanda tangan.</p></div>
+  <div><span class="mono gold">Siang</span><h3>Tetangga mampir</h3><p>"Galon satu, Bu. Sekalian gulanya." Galon keluar, belanjaan lain ikut terjual.</p></div>
+  <div><span class="mono gold">Sore</span><h3>Pesanan masuk dari Hydro</h3><p>Warga sekitar yang pesan lewat Hydro diarahkan ambil di warung Anda.</p></div>
+  <div><span class="mono gold">Malam</span><h3>Pesan stok lewat WA</h3><p>Stok menipis? Kirim WhatsApp, besok diantar lagi.</p></div>
  </div>
 </div></section>
 
 <section class="band" id="daftar"><div class="wrap trial">
  <div>
-  <div class="head" style="margin:0"><span class="label">Cara bergabung</span><h2>Daftar 1 menit, kami yang datang</h2></div>
+  <div class="head" style="margin:0"><span class="label">Cara bergabung</span><h2>Daftar 1 menit, kami yang datang ke warung Anda</h2></div>
   <ol class="tl">
    <li><span class="dot mono">1</span><div><h3>Isi form ini</h3><p>Data terkirim ke WhatsApp Hydro 0813-9522-476.</p></div></li>
    <li><span class="dot mono">2</span><div><h3>Tim kami survei</h3><p>Kami datang ke warung, jelaskan skema dan stok awal.</p></div></li>
