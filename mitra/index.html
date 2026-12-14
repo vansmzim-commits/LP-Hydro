@@ -48,6 +48,16 @@ p{margin:0}
 .card:hover{border-color:var(--line2)}
 .card p{color:var(--mute);font-size:14.5px;line-height:1.6}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:820px}
+.pk .card{display:grid;gap:10px}.pk .hot{border-color:var(--gold)}
+.pk h3{font-size:26px;margin:0}
+.pk ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.pk li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;color:var(--mute);font-size:14.5px}
+.pk li b{color:var(--ink);font-family:"JetBrains Mono",monospace}
+.pk li small{grid-column:1/-1;color:var(--dim);font-size:12.5px}
+.pk .tot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;color:var(--ink);font-weight:600}
+.pk .tot b{color:var(--gold);font-family:"JetBrains Mono",monospace}
+@media(max-width:640px){.pk{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -142,7 +152,7 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
   <span class="label">Program Mitra Warung · Sukabumi</span>
   <h1>Tetangga Anda pasti beli air galon minggu ini. <span class="gold">Di warung siapa?</span></h1>
   <p class="lead">Galon itu belanjaan rutin. Warung yang selalu punya stok jadi tempat tetangga mampir tiap minggu, dan sekalian beli kopi, gula, gas, atau jajan anak. Jadikan warung Anda tempat itu bersama Hydro Pilarmas.</p>
-  <div class="cta"><a class="btn btn-wa" href="#daftar"><svg class="ico"><use href="#i-wa"/></svg>Daftar jadi mitra</a><a class="btn btn-line" href="#cerita">Lihat cara kerjanya<svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  <div class="cta"><a class="btn btn-wa" href="#daftar"><svg class="ico"><use href="#i-wa"/></svg>Daftar jadi mitra</a><a class="btn btn-line" href="#paket">Lihat paket mitra<svg class="ico"><use href="#i-arrow"/></svg></a></div>
  </div>
  <figure class="shot"><img src="mitra-warung.webp" alt="Pemilik warung mitra Hydro Pilarmas di depan rak galon Hydro" width="900" height="899"></figure>
 </div></section>
@@ -189,6 +199,15 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
  </div>
 </div></section>
 
+<section class="band" id="paket"><div class="wrap">
+ <div class="head"><span class="label">Paket awal mitra</span><h2>Mulai dari 5 galon, tidak perlu modal besar</h2><p>Pilih paket sesuai ramainya warung. Galon cukup dijamin Rp30.000 per galon, isi airnya dibayar harga mitra.</p></div>
+ <div class="pk">
+  <article class="card"><span class="mono gold">Paket Mulai</span><h3>5 galon</h3><ul><li>Uang jaminan galon <b>Rp150.000</b><small>5 × Rp30.000</small></li><li>Isi air pertama <b>Rp35.000</b><small>5 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp185.000</b></p><p>Cocok untuk warung yang baru mulai jual galon.</p></article>
+  <article class="card hot"><span class="mono gold">Paket Ramai</span><h3>10 galon</h3><ul><li>Uang jaminan galon <b>Rp300.000</b><small>10 × Rp30.000</small></li><li>Isi air pertama <b>Rp70.000</b><small>10 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp370.000</b></p><p>Untuk warung yang ramai, supaya stok tidak cepat habis.</p></article>
+ </div>
+ <p class="note" style="margin-top:16px">Setelah paket awal, Anda cukup bayar isi air Rp7.000 per galon setiap kali tukar stok.</p>
+</div></section>
+
 <section class="band" id="daftar"><div class="wrap trial">
  <div>
   <div class="head" style="margin:0"><span class="label">Cara bergabung</span><h2>Daftar 1 menit, kami yang datang ke warung Anda</h2></div>
@@ -207,6 +226,9 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
   </div>
   <div class="r2">
    <label for="fj">Jenis usaha<select id="fj"><option>Warung kelontong</option><option>Toko sembako</option><option>Agen gas / galon</option><option>Warung makan / kopi</option><option>Belum punya usaha</option><option>Lainnya</option></select></label>
+   <label for="fp">Paket awal<select id="fp"><option>Paket Mulai 5 galon</option><option>Paket Ramai 10 galon</option><option>Belum tahu, mau konsultasi</option></select></label>
+  </div>
+  <div class="r2">
    <label for="fg">Sudah jual air galon?<select id="fg"><option>Belum pernah</option><option>Sudah, 1–5 galon/hari</option><option>Sudah, 6–15 galon/hari</option><option>Sudah, lebih dari 15 galon/hari</option></select></label>
   </div>
   <label for="fa">Alamat warung<input id="fa" autocomplete="street-address" placeholder="Jalan, RT/RW, kelurahan"></label>
@@ -233,7 +255,7 @@ const rp=n=>'Rp'+n.toLocaleString('id-ID');
 const q=document.getElementById('q');
 const upd=()=>{const n=+q.value;document.getElementById('qv').textContent=n;document.getElementById('rd').textContent=rp(n*3000);document.getElementById('rm').textContent=rp(n*3000*26)};
 q.addEventListener('input',upd);upd();
-const faqs=[['Berapa harga ambil untuk mitra?','Rp7.000 per galon 19 L, dijual ke pembeli Rp10.000. Untung Anda Rp3.000 per galon.'],['Apakah stok diantar ke warung?','Ya. Armada Hydro mengantar stok ke warung Sabtu sampai Kamis, dan galon kosong langsung ditukar.'],['Bagaimana dengan galon untuk stok awal?','Jumlah stok awal dan galonnya kami jelaskan saat tim survei ke warung, disesuaikan dengan perkiraan penjualan Anda.'],['Pembeli bawa galon merek lain, bisa?','Bisa. Galon kosong merek apa pun bisa ditukar dengan galon berisi air Hydro Pilarmas.'],['Saya belum punya warung, bisa daftar?','Bisa diajukan. Isi form dan pilih "Belum punya usaha", tim kami akan menghubungi untuk membahas lokasinya.'],['Kapan tim menghubungi saya?','Setelah form terkirim ke WhatsApp, tim kami membalas di jam operasional Sabtu–Kamis 09.00–16.00 WIB.']];
+const faqs=[['Berapa harga ambil untuk mitra?','Rp7.000 per galon 19 L, dijual ke pembeli Rp10.000. Untung Anda Rp3.000 per galon.'],['Apakah stok diantar ke warung?','Ya. Armada Hydro mengantar stok ke warung Sabtu sampai Kamis, dan galon kosong langsung ditukar.'],['Berapa modal awalnya?','Ada dua paket: 5 galon (jaminan Rp150.000 + isi Rp35.000) dan 10 galon (jaminan Rp300.000 + isi Rp70.000). Uang jaminan galon Rp30.000 per galon.'],['Pembeli bawa galon merek lain, bisa?','Bisa. Galon kosong merek apa pun bisa ditukar dengan galon berisi air Hydro Pilarmas.'],['Saya belum punya warung, bisa daftar?','Bisa diajukan. Isi form dan pilih "Belum punya usaha", tim kami akan menghubungi untuk membahas lokasinya.'],['Kapan tim menghubungi saya?','Setelah form terkirim ke WhatsApp, tim kami membalas di jam operasional Sabtu–Kamis 09.00–16.00 WIB.']];
 document.getElementById('faqs').innerHTML=faqs.map((x,i)=>`<details${i===0?' open':''}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('');
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();
@@ -242,7 +264,7 @@ document.getElementById('f').addEventListener('submit',e=>{
  const err=document.getElementById('ferr'),out=document.getElementById('fout');
  if(miss.length){err.textContent='Mohon isi '+miss.join(', ')+'.';out.classList.remove('on');return}
  err.textContent='';
- const msg=`Halo Hydro Pilarmas, saya mau daftar jadi MITRA warung.\nNama: ${v('fn')}\nWarung: ${v('fu')} (${v('fj')})\nJual galon: ${v('fg')}\nAlamat: ${v('fa')}`;
+ const msg=`Halo Hydro Pilarmas, saya mau daftar jadi MITRA warung.\nNama: ${v('fn')}\nWarung: ${v('fu')} (${v('fj')})\nPaket: ${v('fp')}\nJual galon: ${v('fg')}\nAlamat: ${v('fa')}`;
  const link=wa(msg);
  document.getElementById('fgo').href=link;
  out.classList.add('on');
