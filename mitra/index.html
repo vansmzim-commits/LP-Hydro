@@ -200,12 +200,12 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
 </div></section>
 
 <section class="band" id="paket"><div class="wrap">
- <div class="head"><span class="label">Paket awal mitra</span><h2>Mulai dari 5 galon, tidak perlu modal besar</h2><p>Pilih paket sesuai ramainya warung. Galon cukup dijamin Rp30.000 per galon, isi airnya dibayar harga mitra.</p></div>
+ <div class="head"><span class="label">Paket awal mitra</span><h2>Mulai dari 5 galon, uang jaminan kembali</h2><p>Pilih paket sesuai ramainya warung. Galon cukup dijamin Rp30.000 per galon, isi airnya dibayar harga mitra. Uang jaminan dikembalikan saat Anda berhenti jadi mitra.</p></div>
  <div class="pk">
-  <article class="card"><span class="mono gold">Paket Mulai</span><h3>5 galon</h3><ul><li>Uang jaminan galon <b>Rp150.000</b><small>5 × Rp30.000</small></li><li>Isi air pertama <b>Rp35.000</b><small>5 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp185.000</b></p><p>Cocok untuk warung yang baru mulai jual galon.</p></article>
-  <article class="card hot"><span class="mono gold">Paket Ramai</span><h3>10 galon</h3><ul><li>Uang jaminan galon <b>Rp300.000</b><small>10 × Rp30.000</small></li><li>Isi air pertama <b>Rp70.000</b><small>10 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp370.000</b></p><p>Untuk warung yang ramai, supaya stok tidak cepat habis.</p></article>
+  <article class="card"><span class="mono gold">Paket Mulai</span><h3>5 galon</h3><ul><li>Uang jaminan galon <b>Rp150.000</b><small>5 × Rp30.000 · kembali saat berhenti</small></li><li>Isi air pertama <b>Rp35.000</b><small>5 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp185.000</b></p><p>Cocok untuk warung yang baru mulai jual galon.</p></article>
+  <article class="card hot"><span class="mono gold">Paket Ramai</span><h3>10 galon</h3><ul><li>Uang jaminan galon <b>Rp300.000</b><small>10 × Rp30.000 · kembali saat berhenti</small></li><li>Isi air pertama <b>Rp70.000</b><small>10 × Rp7.000</small></li></ul><p class="tot">Total awal <b>Rp370.000</b></p><p>Untuk warung yang ramai, supaya stok tidak cepat habis.</p></article>
  </div>
- <p class="note" style="margin-top:16px">Setelah paket awal, Anda cukup bayar isi air Rp7.000 per galon setiap kali tukar stok.</p>
+ <p class="note" style="margin-top:16px">Setelah paket awal, Anda cukup bayar isi air Rp7.000 per galon setiap kali tukar stok. Uang jaminan dikembalikan utuh saat berhenti jadi mitra; galon yang rusak dipotong Rp30.000 per galon dari jaminan.</p>
 </div></section>
 
 <section class="band" id="daftar"><div class="wrap trial">
@@ -255,7 +255,7 @@ const rp=n=>'Rp'+n.toLocaleString('id-ID');
 const q=document.getElementById('q');
 const upd=()=>{const n=+q.value;document.getElementById('qv').textContent=n;document.getElementById('rd').textContent=rp(n*3000);document.getElementById('rm').textContent=rp(n*3000*26)};
 q.addEventListener('input',upd);upd();
-const faqs=[['Berapa harga ambil untuk mitra?','Rp7.000 per galon 19 L, dijual ke pembeli Rp10.000. Untung Anda Rp3.000 per galon.'],['Apakah stok diantar ke warung?','Ya. Armada Hydro mengantar stok ke warung Sabtu sampai Kamis, dan galon kosong langsung ditukar.'],['Berapa modal awalnya?','Ada dua paket: 5 galon (jaminan Rp150.000 + isi Rp35.000) dan 10 galon (jaminan Rp300.000 + isi Rp70.000). Uang jaminan galon Rp30.000 per galon.'],['Pembeli bawa galon merek lain, bisa?','Bisa. Galon kosong merek apa pun bisa ditukar dengan galon berisi air Hydro Pilarmas.'],['Saya belum punya warung, bisa daftar?','Bisa diajukan. Isi form dan pilih "Belum punya usaha", tim kami akan menghubungi untuk membahas lokasinya.'],['Kapan tim menghubungi saya?','Setelah form terkirim ke WhatsApp, tim kami membalas di jam operasional Sabtu–Kamis 09.00–16.00 WIB.']];
+const faqs=[['Berapa harga ambil untuk mitra?','Rp7.000 per galon 19 L, dijual ke pembeli Rp10.000. Untung Anda Rp3.000 per galon.'],['Apakah stok diantar ke warung?','Ya. Armada Hydro mengantar stok ke warung Sabtu sampai Kamis, dan galon kosong langsung ditukar.'],['Berapa modal awalnya?','Ada dua paket: 5 galon (jaminan Rp150.000 + isi Rp35.000) dan 10 galon (jaminan Rp300.000 + isi Rp70.000). Uang jaminan galon Rp30.000 per galon.'],['Uang jaminannya kembali?','Kembali saat Anda berhenti jadi mitra. Jaminan ini juga menanggung galon yang rusak: setiap galon rusak dipotong Rp30.000 dari jaminan.'],['Pembeli bawa galon merek lain, bisa?','Bisa. Galon kosong merek apa pun bisa ditukar dengan galon berisi air Hydro Pilarmas.'],['Saya belum punya warung, bisa daftar?','Bisa diajukan. Isi form dan pilih "Belum punya usaha", tim kami akan menghubungi untuk membahas lokasinya.'],['Kapan tim menghubungi saya?','Setelah form terkirim ke WhatsApp, tim kami membalas di jam operasional Sabtu–Kamis 09.00–16.00 WIB.']];
 document.getElementById('faqs').innerHTML=faqs.map((x,i)=>`<details${i===0?' open':''}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('');
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();
