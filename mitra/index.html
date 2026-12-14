@@ -58,6 +58,9 @@ p{margin:0}
 .pk .tot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;color:var(--ink);font-weight:600}
 .pk .tot b{color:var(--gold);font-family:"JetBrains Mono",monospace}
 @media(max-width:640px){.pk{grid-template-columns:minmax(0,1fr)}}
+.loc{display:grid;gap:8px}.loc .lbl{font-size:13.5px;font-weight:600;color:var(--mute)}
+.loc .btn{justify-self:start;min-height:46px}.loc .btn.ok{border-color:var(--wa2);color:#7EE2A0}
+.hint{color:var(--dim);font-size:13px}.hint.ok{color:#7EE2A0}.hint.bad{color:#F2A7A0}
 </style>
 </head>
 <body>
@@ -231,7 +234,12 @@ input:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
   <div class="r2">
    <label for="fg">Sudah jual air galon?<select id="fg"><option>Belum pernah</option><option>Sudah, 1–5 galon/hari</option><option>Sudah, 6–15 galon/hari</option><option>Sudah, lebih dari 15 galon/hari</option></select></label>
   </div>
-  <label for="fa">Alamat warung<input id="fa" autocomplete="street-address" placeholder="Jalan, RT/RW, kelurahan"></label>
+  <div class="loc">
+   <span class="lbl">Lokasi warung</span>
+   <button class="btn btn-line" type="button" id="gps"><svg class="ico"><use href="#i-pin"/></svg>Pakai lokasi saya sekarang</button>
+   <p class="hint" id="gpsmsg">Ketuk tombol saat Anda berada di warung. Titik lokasi langsung terisi, tim kami tinggal datang.</p>
+  </div>
+  <label for="fa">Alamat / patokan<input id="fa" autocomplete="street-address" placeholder="mis. Jl. Jembatan Merah, RT 02/05, dekat masjid"></label>
   <p class="err" id="ferr" aria-live="polite"></p>
   <button class="btn btn-wa" type="submit"><svg class="ico"><use href="#i-wa"/></svg>Kirim pendaftaran</button>
   <div class="out" id="fout" aria-live="polite"><span>Data Anda sudah disiapkan. Ketuk tombol di bawah untuk mengirimnya ke WhatsApp Hydro <span class="mono">0813-9522-476</span>.</span><a class="btn btn-wa" id="fgo" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Kirim lewat WhatsApp</a></div>
@@ -257,14 +265,25 @@ const upd=()=>{const n=+q.value;document.getElementById('qv').textContent=n;docu
 q.addEventListener('input',upd);upd();
 const faqs=[['Berapa harga ambil untuk mitra?','Rp7.000 per galon 19 L, dijual ke pembeli Rp10.000. Untung Anda Rp3.000 per galon.'],['Apakah stok diantar ke warung?','Ya. Armada Hydro mengantar stok ke warung Sabtu sampai Kamis, dan galon kosong langsung ditukar.'],['Berapa modal awalnya?','Ada dua paket: 5 galon (jaminan Rp150.000 + isi Rp35.000) dan 10 galon (jaminan Rp300.000 + isi Rp70.000). Uang jaminan galon Rp30.000 per galon.'],['Uang jaminannya kembali?','Kembali saat Anda berhenti jadi mitra. Jaminan ini juga menanggung galon yang rusak: setiap galon rusak dipotong Rp30.000 dari jaminan.'],['Pembeli bawa galon merek lain, bisa?','Bisa. Galon kosong merek apa pun bisa ditukar dengan galon berisi air Hydro Pilarmas.'],['Saya belum punya warung, bisa daftar?','Bisa diajukan. Isi form dan pilih "Belum punya usaha", tim kami akan menghubungi untuk membahas lokasinya.'],['Kapan tim menghubungi saya?','Setelah form terkirim ke WhatsApp, tim kami membalas di jam operasional Sabtu–Kamis 09.00–16.00 WIB.']];
 document.getElementById('faqs').innerHTML=faqs.map((x,i)=>`<details${i===0?' open':''}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('');
+let pos=null;
+const gps=document.getElementById('gps'),gm=document.getElementById('gpsmsg');
+gps.addEventListener('click',()=>{
+ if(!navigator.geolocation){gm.className='hint bad';gm.textContent='HP Anda tidak mendukung lokasi otomatis. Isi alamat dan patokan saja.';return}
+ gm.className='hint';gm.textContent='Mencari lokasi... izinkan akses lokasi jika diminta.';
+ navigator.geolocation.getCurrentPosition(p=>{
+  pos=[p.coords.latitude.toFixed(6),p.coords.longitude.toFixed(6)];
+  gps.classList.add('ok');gps.lastChild.textContent='Lokasi tersimpan ✓';
+  gm.className='hint ok';gm.textContent='Titik: '+pos.join(', ')+' (akurasi ±'+Math.round(p.coords.accuracy)+' m)';
+ },err=>{gm.className='hint bad';gm.textContent=err.code===1?'Akses lokasi ditolak. Aktifkan izin lokasi di browser, atau isi alamat dan patokan saja.':'Lokasi belum didapat. Coba lagi di luar ruangan, atau isi alamat saja.'},{enableHighAccuracy:true,timeout:15000,maximumAge:0});
+});
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
- const miss=[['fn','nama pemilik'],['fu','nama warung'],['fa','alamat warung']].filter(x=>!v(x[0])).map(x=>x[1]);
+ const miss=[['fn','nama pemilik'],['fu','nama warung']].filter(x=>!v(x[0])).map(x=>x[1]);if(!pos&&!v('fa'))miss.push('lokasi atau alamat warung');
  const err=document.getElementById('ferr'),out=document.getElementById('fout');
  if(miss.length){err.textContent='Mohon isi '+miss.join(', ')+'.';out.classList.remove('on');return}
  err.textContent='';
- const msg=`Halo Hydro Pilarmas, saya mau daftar jadi MITRA warung.\nNama: ${v('fn')}\nWarung: ${v('fu')} (${v('fj')})\nPaket: ${v('fp')}\nJual galon: ${v('fg')}\nAlamat: ${v('fa')}`;
+ const msg=`Halo Hydro Pilarmas, saya mau daftar jadi MITRA warung.\nNama: ${v('fn')}\nWarung: ${v('fu')} (${v('fj')})\nPaket: ${v('fp')}\nJual galon: ${v('fg')}\nAlamat: ${v('fa')||'-'}`+(pos?`\nTitik lokasi: https://maps.google.com/?q=${pos[0]},${pos[1]}`:'');
  const link=wa(msg);
  document.getElementById('fgo').href=link;
  out.classList.add('on');
