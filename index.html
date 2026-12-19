@@ -161,7 +161,7 @@ p{margin:0}
   <div class="m"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><div><b>TDS 3 ppm</b><span>Zat terlarut rendah</span></div></div>
   <div class="m"><span class="dot"><svg class="ico"><use href="#i-flask"/></svg></span><div><b>pH 7,5</b><span>Seimbang &amp; segar</span></div></div>
   <div class="m"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><b>Halal resmi</b><span>Halal Indonesia</span></div></div>
-  <div class="m"><span class="dot"><svg class="ico"><use href="#i-layers"/></svg></span><div><b>6 tahap RO</b><span>Hydro Purification</span></div></div>
+  <div class="m"><span class="dot"><svg class="ico"><use href="#i-layers"/></svg></span><div><b>6 tahap</b><span>Hydro Purification</span></div></div>
  </div>
 </section>
 
@@ -182,7 +182,7 @@ p{margin:0}
  <div class="wrap why">
   <div class="head"><span class="label">Kenapa Hydro Pilarmas</span><h2>Kualitas yang bisa dicek, bukan cuma janji</h2><p>Angka kualitas kami ukur berkala, prosesnya tertutup, dan setiap galon dikirim bersegel.</p><figure class="seal"><img src="tutup.webp" alt="Tutup galon Hydro Pilarmas bersegel dengan stiker TDS 3 dan pH 7,5" width="800" height="752" loading="lazy"><figcaption><svg class="ico"><use href="#i-shield"/></svg>Tutup bersegel dengan stiker Hydro Pilarmas di setiap galon</figcaption></figure></div>
   <div class="g2">
-   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><div><h3>Murni</h3><p>Filtrasi berlapis dan membran RO menurunkan TDS sampai sekitar 3 ppm.</p></div></div>
+   <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-drop"/></svg></span><div><h3>Murni</h3><p>Filtrasi berlapis dan pemurnian bertahap menurunkan TDS sampai sekitar 3 ppm.</p></div></div>
    <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><h3>Higienis</h3><p>Galon dicuci di zona terpisah, diisi di ruang tertutup, lalu disegel.</p></div></div>
    <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-cal"/></svg></span><div><h3>Antar terjadwal</h3><p>Sabtu sampai Kamis. Stok untuk hari Jumat disiapkan sejak Kamis.</p></div></div>
    <div class="card feat"><span class="dot"><svg class="ico"><use href="#i-doc"/></svg></span><div><h3>Dokumen vendor siap</h3><p>Sertifikat halal dan profil usaha siap dilampirkan untuk mitra usaha.</p></div></div>
@@ -462,7 +462,7 @@ const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 const ck='<svg class="ico"><use href="#i-check"/></svg>';
 const waIco='<svg class="ico"><use href="#i-wa"/></svg>';
 
-const steps=[['Air baku tertutup','Ditampung dan dialirkan dalam sistem tertutup.'],['Penyaringan awal','Menahan partikel kasar dan endapan.'],['Filtrasi media','Menjernihkan serta menetralkan bau dan rasa.'],['Filtrasi halus','Menyaring partikel mikro sebelum RO.'],['Membran RO','Menurunkan TDS sampai sekitar 3 ppm.'],['Pengisian & segel','Diisi di ruang tertutup lalu disegel.']];
+const steps=[['Air baku tertutup','Ditampung dan dialirkan dalam sistem tertutup.'],['Penyaringan awal','Menahan partikel kasar dan endapan.'],['Filtrasi media','Menjernihkan serta menetralkan bau dan rasa.'],['Filtrasi halus','Menyaring partikel mikro sebelum tahap pemurnian.'],['Pemurnian akhir','Menurunkan TDS sampai sekitar 3 ppm.'],['Pengisian & segel','Diisi di ruang tertutup lalu disegel.']];
 document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="st"><span class="n mono">Tahap 0${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
 const zones=[['Pengolahan terpadu','Seluruh tahap purifikasi berjalan di satu jalur.'],['Pencucian galon','Galon kosong dicuci terpisah sebelum diisi.'],['Pengisian & segel','Pengisian higienis lalu disegel rapat.'],['Penyimpanan & muat pagi','Galon siap kirim ditata rapi untuk armada.']];
