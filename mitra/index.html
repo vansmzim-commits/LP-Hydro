@@ -570,6 +570,7 @@ footer{background:#040d1b;color:#a9b7cc;padding:40px 0 100px;font-size:14.5px}
           <input type="text" id="mapsLink" inputmode="url" placeholder="Contoh: link dari tombol Bagikan di Google Maps">
         </div>
       </div>
+      <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="situs">Jangan diisi</label><input type="text" id="situs" name="situs" tabindex="-1" autocomplete="off"></div>
       <div class="err" id="err">Mohon isi nama, nomor WhatsApp, dan alamat dulu.</div>
       <button class="btn btn-wa" type="submit"><svg><use href="#i-wa"/></svg>Kirim pendaftaran lewat WhatsApp</button>
       <p class="form-note" id="waAlt" style="display:none">Kalau WhatsApp belum terbuka, <a id="waAltLink" href="#" style="color:var(--green2);font-weight:700">tekan di sini</a>.</p>
@@ -645,6 +646,14 @@ footer{background:#040d1b;color:#a9b7cc;padding:40px 0 100px;font-size:14.5px}
       lokMsg.className='loc-msg bad';
     },{enableHighAccuracy:true,timeout:15000,maximumAge:0});
   });
+  // salinan pendaftaran ke Pilar Mas One. WhatsApp tetap dibuka walau penyimpanan gagal atau lambat.
+  var SIMPAN='https://pilarmas.my.id/api/pilarmas/v43/publik/mitra-hydro', REF='';
+  function buatRef(){try{var a=new Uint8Array(12);crypto.getRandomValues(a);return 'web-'+Array.prototype.map.call(a,function(b){return ('0'+b.toString(16)).slice(-2)}).join('')}catch(_){return 'web-'+Date.now().toString(36)+Math.random().toString(36).slice(2,10)}}
+  function simpan(data,lanjut){
+    var selesai=false,go=function(){if(!selesai){selesai=true;lanjut()}};
+    setTimeout(go,1500);
+    try{fetch(SIMPAN,{method:'POST',mode:'cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(data)}).then(go,go)}catch(_){go()}
+  }
   // form -> WhatsApp
   document.getElementById('formMitra').addEventListener('submit',function(e){
     e.preventDefault();
@@ -661,7 +670,8 @@ footer{background:#040d1b;color:#a9b7cc;padding:40px 0 100px;font-size:14.5px}
       (v('mapsLink')?'\nLink Google Maps: '+v('mapsLink'):'');
     var url='https://wa.me/'+WA+'?text='+encodeURIComponent(t);
     var al=document.getElementById('waAltLink'); al.href=url; al.removeAttribute('target'); document.getElementById('waAlt').style.display='block';
-    window.location.href=url;
+    if(!REF)REF=buatRef();
+    simpan({ref:REF,nama:nama,hp:hp,jenis:jenis,usaha:v('usaha'),paket:v('paketSel'),sudah:v('sudah'),alamat:alamat,lat:v('lat'),lng:v('lng'),mapsLink:v('mapsLink'),situs:v('situs')},function(){window.location.href=url;});
   });
   // reveal on scroll
   if('IntersectionObserver' in window){
